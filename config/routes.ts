@@ -36,6 +36,18 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
+	{
+		path: '/doan-so',
+		name: 'Đoán số',
+		component: './DoanSo',
+		icon: 'QuestionCircleOutlined',
+	},
+	{
+		path: '/todo-list',
+		name: 'Todo List',
+		component: './ToDoList',
+		icon: 'CheckSquareOutlined',
+	},
 
 	// DANH MUC HE THONG
 	// {
